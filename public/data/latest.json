@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:57:24.200Z",
+  "generatedAt": "2026-12-01T23:54:38.031Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -23,7 +23,7 @@
       "cachedRead": null,
       "cachedWrite": null,
       "monthlyLimit": 30,
-      "monthlyRequests": 566,
+      "monthlyRequests": 283,
       "notes": [],
       "aa": {
         "name": "Gemini 4 Argon (High)",
@@ -36,11 +36,11 @@
       },
       "go": {
         "monthlyLimit": 30,
-        "monthlyRequests": 566
+        "monthlyRequests": 283
       },
       "go-plus": {
         "monthlyLimit": 120,
-        "monthlyRequests": 2260
+        "monthlyRequests": 1130
       }
     },
     {
@@ -49,8 +49,8 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 15,
-      "monthlyRequests": 147,
+      "monthlyLimit": 60,
+      "monthlyRequests": 588,
       "notes": [],
       "aa": {
         "name": "Kimi K3.1 Pro",
@@ -62,12 +62,12 @@
         "contextWindow": 1000000
       },
       "go": {
-        "monthlyLimit": 15,
-        "monthlyRequests": 147
-      },
-      "go-plus": {
         "monthlyLimit": 60,
         "monthlyRequests": 588
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 1180
       }
     },
     {
@@ -449,7 +449,7 @@
       }
     },
     {
-      "name": "Beam Free",
+      "name": "Beam Contributor",
       "input": null,
       "output": null,
       "cachedRead": null,
@@ -479,14 +479,12 @@
   "unmatched": [
     "Kimi K3",
     "Qwen3.8 Max",
-    "GLM-5.2",
-    "Kimi K2.7 Code",
     "Hy4 preview",
     "GPT-5.6 Luna",
     "Hy4",
     "Hy3",
     "Qwen3.7 Plus",
-    "LongCat 2.5",
+    "LongCat-2.5",
     "Muse Spark 1.2 Contributor",
     "Muse Spark 1.3 Contributor",
     "Hy4 flash",
