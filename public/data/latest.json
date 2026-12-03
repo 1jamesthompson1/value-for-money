@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:54:38.031Z",
+  "generatedAt": "2026-12-03T05:04:47.678Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -22,8 +22,8 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 30,
-      "monthlyRequests": 283,
+      "monthlyLimit": 15,
+      "monthlyRequests": 142,
       "notes": [],
       "aa": {
         "name": "Gemini 4 Argon (High)",
@@ -35,12 +35,12 @@
         "contextWindow": 1000000
       },
       "go": {
-        "monthlyLimit": 30,
-        "monthlyRequests": 283
+        "monthlyLimit": 15,
+        "monthlyRequests": 142
       },
       "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 1130
+        "monthlyLimit": 60,
+        "monthlyRequests": 566
       }
     },
     {
