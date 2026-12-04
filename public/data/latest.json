@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:04:47.678Z",
+  "generatedAt": "2026-12-04T05:58:47.121Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -479,6 +479,8 @@
   "unmatched": [
     "Kimi K3",
     "Qwen3.8 Max",
+    "GLM-5.4",
+    "MiniMax M4",
     "Hy4 preview",
     "GPT-5.6 Luna",
     "Hy4",
