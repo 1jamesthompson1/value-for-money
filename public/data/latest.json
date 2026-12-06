@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:23:57.937Z",
+  "generatedAt": "2026-12-06T14:26:38.468Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -490,6 +490,7 @@
     "Muse Spark 1.2 Contributor",
     "Muse Spark 1.3 Contributor",
     "Hy4 flash",
-    "Iceman Contributor Free"
+    "Iceman Contributor Free",
+    "SubQ Savant 1.4 Free"
   ]
 }
