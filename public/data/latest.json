@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:03:14.102Z",
+  "generatedAt": "2026-12-08T16:46:01.814Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -53,7 +53,7 @@
       "monthlyRequests": 790,
       "notes": [],
       "aa": {
-        "name": "MiniMax-M4",
+        "name": "MiniMax-M4 (Max)",
         "slug": null,
         "intelligence": 46.7,
         "estimated": false,
