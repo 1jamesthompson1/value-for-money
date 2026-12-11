@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:54:56.077Z",
+  "generatedAt": "2026-12-11T21:59:28.805Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -260,6 +260,33 @@
       }
     },
     {
+      "name": "Beam Contributor",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": "unlimited",
+      "monthlyRequests": "unlimited",
+      "notes": [],
+      "aa": {
+        "name": "Beam 2.0 (Pre-RL Checkpoint)",
+        "slug": null,
+        "intelligence": 31.42,
+        "estimated": false,
+        "creator": "Reflection",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      },
+      "go-plus": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      }
+    },
+    {
       "name": "MiMo-V2.6-Pro",
       "input": null,
       "output": null,
@@ -446,33 +473,6 @@
       "go-plus": {
         "monthlyLimit": 60,
         "monthlyRequests": 4180
-      }
-    },
-    {
-      "name": "Beam Contributor",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": "unlimited",
-      "monthlyRequests": "unlimited",
-      "notes": [],
-      "aa": {
-        "name": "Beam 1.0",
-        "slug": null,
-        "intelligence": 17.66,
-        "estimated": false,
-        "creator": "Reflection",
-        "openWeights": true,
-        "contextWindow": 1048576
-      },
-      "go": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
-      },
-      "go-plus": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
       }
     }
   ],
