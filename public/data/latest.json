@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:43:39.571Z",
+  "generatedAt": "2026-12-15T23:47:29.981Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -152,6 +152,60 @@
       }
     },
     {
+      "name": "Muse Ember 1.1 Free",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": "unlimited",
+      "monthlyRequests": "unlimited",
+      "notes": [],
+      "aa": {
+        "name": "Muse Ember 1.1 (Max)",
+        "slug": null,
+        "intelligence": 40.76,
+        "estimated": false,
+        "creator": "Meta",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      },
+      "go-plus": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 100,
+      "monthlyRequests": 43300,
+      "notes": [],
+      "aa": {
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "slug": null,
+        "intelligence": 40.64,
+        "estimated": false,
+        "creator": "DeepSeek",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 100,
+        "monthlyRequests": 43300
+      },
+      "go-plus": {
+        "monthlyLimit": 200,
+        "monthlyRequests": 86700
+      }
+    },
+    {
       "name": "Step 5",
       "input": null,
       "output": null,
@@ -230,33 +284,6 @@
       "go-plus": {
         "monthlyLimit": 60,
         "monthlyRequests": 676
-      }
-    },
-    {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 100,
-      "monthlyRequests": 43300,
-      "notes": [],
-      "aa": {
-        "name": "DeepSeek V4.1 Flash 1017 (Max)",
-        "slug": null,
-        "intelligence": 32.4,
-        "estimated": false,
-        "creator": "DeepSeek",
-        "openWeights": true,
-        "contextWindow": 1000000
-      },
-      "go": {
-        "monthlyLimit": 100,
-        "monthlyRequests": 43300
-      },
-      "go-plus": {
-        "monthlyLimit": 200,
-        "monthlyRequests": 86700
       }
     },
     {
