@@ -48,6 +48,7 @@ jobs:
             echo "No data changes to commit."
           else
             git commit -m "chore: refresh usage snapshot $(date -u +%F)"
+            git pull --rebase -X theirs origin main
             git push
           fi
 

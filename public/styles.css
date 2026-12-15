@@ -237,6 +237,11 @@ h2 {
   background: var(--dot-other);
 }
 
+.dot-unscored {
+  background: var(--card);
+  border: 1.5px solid var(--faint);
+}
+
 .line-key {
   width: 18px;
   height: 0;
@@ -311,6 +316,17 @@ h2 {
 
 .point.unlimited circle.mark {
   fill: var(--amber);
+}
+
+.point.unscored circle.mark {
+  fill: var(--card);
+  stroke: var(--faint);
+  stroke-width: 1.75;
+  stroke-dasharray: 2.5 1.5;
+}
+
+.point.unscored.unlimited circle.mark {
+  stroke: var(--amber);
 }
 
 .point:hover circle.halo,
@@ -434,6 +450,11 @@ h2 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.tt-badge-muted {
+  background: var(--bg);
+  color: var(--muted);
 }
 
 /* Table ------------------------------------------------------------ */

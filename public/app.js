@@ -95,17 +95,35 @@ function escapeHtml(value) {
 function rowsForState() {
   if (!DATA) return [];
   const metric = METRICS[state.metric];
-  return DATA.models
+  const models = [...DATA.models];
+  const knownNames = new Set(models.map((model) => model.name));
+  // Backwards compatibility for older snapshots that put full models in unmatched.
+  for (const item of DATA.unmatched ?? []) {
+    if (item && typeof item === "object" && item.name && !knownNames.has(item.name)) {
+      models.push(item);
+    }
+  }
+
+  return models
     .map((model) => {
       const plan = model[state.plan] ?? model.go;
       if (!plan) return null;
       const raw = metric.value(plan);
+      if (raw == null) return null;
       const unlimited = raw === "unlimited";
       const usage = unlimited ? null : Number(raw);
       const score = model.aa?.intelligence;
-      if (!Number.isFinite(score)) return null;
+      const hasScore = Number.isFinite(score);
       if (!unlimited && !Number.isFinite(usage)) return null;
-      return { model, plan, score, usage, unlimited, front: false };
+      return {
+        model,
+        plan,
+        score: hasScore ? score : 0,
+        hasScore,
+        usage,
+        unlimited,
+        front: false,
+      };
     })
     .filter(Boolean);
 }
@@ -113,8 +131,9 @@ function rowsForState() {
 function markPareto(rows) {
   // Maximise both usage and score. Unlimited usage is treated as +Infinity,
   // then walk from most usage to least, keeping points that set a new high score.
+  // Models without an AA score are plotted at 0 but never belong to the front.
   const usageOf = (row) => (row.unlimited ? Infinity : row.usage);
-  const sorted = [...rows].sort((a, b) => {
+  const sorted = rows.filter((row) => row.hasScore).sort((a, b) => {
     const usageA = usageOf(a);
     const usageB = usageOf(b);
     if (usageA !== usageB) return usageB - usageA;
@@ -240,7 +259,10 @@ function draw() {
     return plotLeft + ((value - domainMin) / (domainMax - domainMin)) * (plotRight - plotLeft);
   };
 
-  const maxScore = Math.max(...rows.map((row) => row.score));
+  const maxScore = Math.max(
+    0,
+    ...rows.filter((row) => row.hasScore).map((row) => row.score)
+  );
   const yMax = Math.max(10, Math.ceil((maxScore + 2) / 10) * 10);
   const yScale = (value) =>
     plotBottom - (value / yMax) * (plotBottom - plotTop);
@@ -396,17 +418,20 @@ function draw() {
   positioned.sort((a, b) => Number(a.row.front) - Number(b.row.front));
 
   for (const { row, x, y } of positioned) {
+    const scoreLabel = row.hasScore
+      ? `intelligence ${row.score.toFixed(1)}`
+      : "no AA score, plotted at 0";
     const group = svgElement(
       "g",
       {
-        class: `point ${row.front ? "front" : "other"}${row.unlimited ? " unlimited" : ""}`,
+        class: `point ${row.front ? "front" : "other"}${
+          row.unlimited ? " unlimited" : ""
+        }${row.hasScore ? "" : " unscored"}`,
         tabindex: 0,
         role: "button",
-        "aria-label": `${row.model.name}, intelligence ${row.score.toFixed(
-          1
-        )}, ${formatUsage(row.plan.monthlyRequests)} requests per month${
-          row.front ? ", Pareto front" : ""
-        }`,
+        "aria-label": `${row.model.name}, ${scoreLabel}, ${formatUsage(
+          row.plan.monthlyRequests
+        )} requests per month${row.front ? ", Pareto front" : ""}`,
       },
       svg
     );
@@ -468,19 +493,26 @@ function tooltipHtml(row) {
   const aa = model.aa;
   const plan = row.plan;
   const notes = model.notes?.length ? model.notes.join(" · ") : null;
-  const variant = aa.name && aa.name !== model.name ? aa.name : null;
+  const variant = aa?.name && aa.name !== model.name ? aa.name : null;
+  const scoreLabel = row.hasScore ? row.score.toFixed(1) : "No AA score";
 
   return `
     <div class="tt-title">${escapeHtml(model.name)}</div>
     ${variant ? `<div class="tt-sub">AA: ${escapeHtml(variant)}</div>` : ""}
     <div class="tt-grid">
-      <span>Intelligence</span><b>${aa.intelligence.toFixed(1)}</b>
+      <span>Intelligence</span><b>${scoreLabel}</b>
       <span>Requests / month</span><b>${formatUsage(plan.monthlyRequests)}</b>
       <span>Included usage</span><b>${formatLimit(plan.monthlyLimit)}</b>
       <span>Price / 1M</span><b>${formatPrice(model.input)} in · ${formatPrice(model.output)} out</b>
-      <span>Creator</span><b>${escapeHtml(aa.creator ?? "—")}</b>
+      <span>Creator</span><b>${escapeHtml(aa?.creator ?? "—")}</b>
     </div>
-    ${row.front ? '<span class="tt-badge">Pareto front</span>' : ""}
+    ${
+      row.front
+        ? '<span class="tt-badge">Pareto front</span>'
+        : !row.hasScore
+          ? '<span class="tt-badge tt-badge-muted">Plotted at 0 · no AA score</span>'
+          : ""
+    }
     ${notes ? `<div class="tt-note">${escapeHtml(notes)}</div>` : ""}
   `;
 }
@@ -560,10 +592,15 @@ function renderFrontTable(front) {
     .join("");
 }
 
+function unmatchedNames() {
+  return [...(DATA.unmatched ?? [])]
+    .map((item) => (typeof item === "string" ? item : item?.name))
+    .filter(Boolean)
+    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+}
+
 function renderUnlisted() {
-  const names = [...(DATA.unmatched ?? [])].sort((a, b) =>
-    a.localeCompare(b, "en", { sensitivity: "base" })
-  );
+  const names = unmatchedNames();
 
   if (!names.length) {
     unlistedCard.hidden = true;
@@ -578,15 +615,18 @@ function renderUnlisted() {
 }
 
 function renderNote(rows, front) {
-  const matched = DATA.models.length;
+  const matched = DATA.models.filter((model) =>
+    Number.isFinite(model.aa?.intelligence)
+  ).length;
   const unmatched = DATA.unmatched?.length ?? 0;
+  const unscored = rows.filter((row) => !row.hasScore).length;
   const unlimited = rows.filter((row) => row.unlimited).length;
   const parts = [
     `<em>${matched}</em> matched models plotted · <em>${front.length}</em> on the Pareto front`,
   ];
   if (unmatched) {
     parts.push(
-      `${unmatched} Go model${unmatched === 1 ? "" : "s"} without an AA score listed below`
+      `${unscored || unmatched} Go model${(unscored || unmatched) === 1 ? "" : "s"} without an AA score plotted at 0`
     );
   }
   if (unlimited) parts.push("∞ = unlimited free model");
@@ -594,8 +634,12 @@ function renderNote(rows, front) {
 }
 
 function renderMeta() {
-  const matched = DATA.models.length;
-  const total = matched + (DATA.unmatched?.length ?? 0);
+  const modelNames = new Set(DATA.models.map((model) => model.name));
+  const extraUnmatched = unmatchedNames().filter((name) => !modelNames.has(name)).length;
+  const matched = DATA.models.filter((model) =>
+    Number.isFinite(model.aa?.intelligence)
+  ).length;
+  const total = DATA.models.length + extraUnmatched;
   const updated = new Date(DATA.generatedAt);
   metaEl.textContent = `Updated ${dateFormat.format(updated)} · ${matched} of ${total} Go models matched to Artificial Analysis`;
 }

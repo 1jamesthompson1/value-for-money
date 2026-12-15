@@ -603,10 +603,11 @@ async function main() {
 
     if (!aa) {
       unmatched.push(model.name);
-      continue;
+    } else {
+      const wanted = normalizeName(model.name);
+      if (AA_ALIASES[wanted]) usedAliases.push(`${model.name} → ${aa.name}`);
     }
-    const wanted = normalizeName(model.name);
-    if (AA_ALIASES[wanted]) usedAliases.push(`${model.name} → ${aa.name}`);
+    // Keep unscored models in the payload too, so the chart can plot them at 0.
     models.push(serialiseModel(model, aa));
   }
 
@@ -650,8 +651,9 @@ async function main() {
   }
 
   // Degenerate guard: never publish a mostly-empty snapshot.
-  if (models.length < 5) {
-    throw new Error(`Only ${models.length} models matched; refusing to publish`);
+  const matchedCount = models.filter((model) => model.aa).length;
+  if (matchedCount < 5) {
+    throw new Error(`Only ${matchedCount} models matched; refusing to publish`);
   }
 
   await mkdir(HISTORY_DIR, { recursive: true });
@@ -682,7 +684,9 @@ async function main() {
   );
 
   console.log(`Wrote snapshot for ${date}`);
-  console.log(`Matched ${models.length} models, ${unmatched.length} unmatched`);
+  console.log(
+    `Matched ${matchedCount} models, ${unmatched.length} without an AA score`
+  );
   if (retired.length) console.log(`  from AA model pages: ${retired.join("; ")}`);
   if (unmatched.length) console.log(`  unmatched: ${unmatched.join(", ")}`);
   if (usedAliases.length) console.log(`  aliases: ${usedAliases.join("; ")}`);
