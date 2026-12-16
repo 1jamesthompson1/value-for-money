@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:14:26.195Z",
+  "generatedAt": "2026-12-16T15:59:24.824Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -152,13 +152,13 @@
       }
     },
     {
-      "name": "Muse Ember 1.1 Free",
+      "name": "Muse Ember 1.1",
       "input": null,
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": "unlimited",
-      "monthlyRequests": "unlimited",
+      "monthlyLimit": 60,
+      "monthlyRequests": 41200,
       "notes": [],
       "aa": {
         "name": "Muse Ember 1.1 (Max)",
@@ -170,12 +170,12 @@
         "contextWindow": 1048576
       },
       "go": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
+        "monthlyLimit": 60,
+        "monthlyRequests": 41200
       },
       "go-plus": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
+        "monthlyLimit": 240,
+        "monthlyRequests": 165000
       }
     },
     {
