@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:59:24.824Z",
+  "generatedAt": "2026-12-17T11:42:38.685Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -138,7 +138,7 @@
         "slug": null,
         "intelligence": 41.68,
         "estimated": false,
-        "creator": "Z AI",
+        "creator": "Z.ai",
         "openWeights": false,
         "contextWindow": 1000000
       },
@@ -435,7 +435,7 @@
         "slug": null,
         "intelligence": 27.74,
         "estimated": false,
-        "creator": "Z AI",
+        "creator": "Z.ai",
         "openWeights": true,
         "contextWindow": 1000000
       },
