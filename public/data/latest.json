@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:00:57.379Z",
+  "generatedAt": "2026-12-22T12:43:08.901Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -26,7 +26,7 @@
       "monthlyRequests": 588,
       "notes": [],
       "aa": {
-        "name": "Kimi K3.1 Pro",
+        "name": "Kimi K3.1 Pro (Max)",
         "slug": null,
         "intelligence": 43.06,
         "estimated": false,
@@ -184,8 +184,8 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 1700,
+      "monthlyLimit": 15,
+      "monthlyRequests": 426,
       "notes": [],
       "aa": {
         "name": "Step 5",
@@ -197,12 +197,12 @@
         "contextWindow": 1000000
       },
       "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 1700
+        "monthlyLimit": 15,
+        "monthlyRequests": 426
       },
       "go-plus": {
-        "monthlyLimit": 180,
-        "monthlyRequests": 5110
+        "monthlyLimit": 60,
+        "monthlyRequests": 1700
       }
     },
     {
