@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:43:08.901Z",
+  "generatedAt": "2026-12-23T12:21:07.489Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -41,6 +41,33 @@
       "go-plus": {
         "monthlyLimit": 120,
         "monthlyRequests": 1180
+      }
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 2650,
+      "notes": [],
+      "aa": {
+        "name": "Kimi K3.2 Flash (Max)",
+        "slug": null,
+        "intelligence": 42.86,
+        "estimated": false,
+        "creator": "Kimi",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 2650
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 10600
       }
     },
     {
@@ -387,6 +414,25 @@
       }
     },
     {
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 4300,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 4300
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 17200
+      }
+    },
+    {
       "name": "Gemini 4 Argon",
       "input": null,
       "output": null,
@@ -422,6 +468,25 @@
       "go-plus": {
         "monthlyLimit": 400,
         "monthlyRequests": 5280
+      }
+    },
+    {
+      "name": "GLM-5.3 Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 105,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 105
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 418
       }
     },
     {
@@ -520,6 +585,25 @@
       }
     },
     {
+      "name": "Kimi K3.1 Pro Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 117,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 117
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 468
+      }
+    },
+    {
       "name": "LongCat-2.5",
       "input": null,
       "output": null,
@@ -593,44 +677,6 @@
       "go-plus": {
         "monthlyLimit": 180,
         "monthlyRequests": 9620
-      }
-    },
-    {
-      "name": "Muse Spark 1.2 Contributor",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 45300,
-      "notes": [],
-      "aa": null,
-      "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 45300
-      },
-      "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 90600
-      }
-    },
-    {
-      "name": "Muse Spark 1.3 Contributor",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 45300,
-      "notes": [],
-      "aa": null,
-      "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 45300
-      },
-      "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 90600
       }
     },
     {
@@ -712,6 +758,8 @@
   ],
   "unmatched": [
     "Kimi K3",
+    "GLM-5.3 Fast",
+    "Kimi K3.1 Pro Fast",
     "Gemini 4 Argon",
     "Qwen3.8 Max",
     "DeepSeek V4 Pro",
@@ -720,12 +768,11 @@
     "Hy4",
     "MiniMax-M3",
     "MiniMax M3.1 Flash",
+    "DeepSeek V4.1 Flash 1214 Fast",
     "Qwen3.7 Plus",
     "Qwen3.8 Flash",
     "LongCat-2.5",
     "MiMo-V2.6-Flash",
-    "Muse Spark 1.2 Contributor",
-    "Muse Spark 1.3 Contributor",
     "Hy4 flash",
     "Iceman Contributor Free",
     "SubQ Savant 1.4 Free"
