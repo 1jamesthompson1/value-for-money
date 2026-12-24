@@ -1,0 +1,807 @@
+{
+  "generatedAt": "2026-12-24T12:29:51.333Z",
+  "sources": {
+    "opencode": "https://opencode.ai/console/go/",
+    "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
+    "aaMethod": "Highest Artificial Analysis Intelligence Index configuration per model. Models retired from the AA leaderboard are read from their AA model page."
+  },
+  "plans": {
+    "go": {
+      "label": "Go",
+      "monthlyPrice": 10
+    },
+    "go-plus": {
+      "label": "Go Plus",
+      "monthlyPrice": 40
+    }
+  },
+  "models": [
+    {
+      "name": "Kimi K3.2 Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 2650,
+      "notes": [],
+      "aa": {
+        "name": "Kimi K3.2 Flash (Max)",
+        "slug": null,
+        "intelligence": 43.65,
+        "estimated": false,
+        "creator": "Kimi",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 2650
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 10600
+      }
+    },
+    {
+      "name": "MiniMax M4",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 790,
+      "notes": [],
+      "aa": {
+        "name": "MiniMax-M4 (Max)",
+        "slug": null,
+        "intelligence": 43.39,
+        "estimated": false,
+        "creator": "MiniMax",
+        "openWeights": false,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 790
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 3160
+      }
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 588,
+      "notes": [],
+      "aa": {
+        "name": "Kimi K3.1 Pro (Max)",
+        "slug": null,
+        "intelligence": 43.16,
+        "estimated": false,
+        "creator": "Kimi",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 588
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 1180
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 100,
+      "monthlyRequests": 43300,
+      "notes": [],
+      "aa": {
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "slug": null,
+        "intelligence": 39.57,
+        "estimated": false,
+        "creator": "DeepSeek",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 100,
+        "monthlyRequests": 43300
+      },
+      "go-plus": {
+        "monthlyLimit": 200,
+        "monthlyRequests": 86700
+      }
+    },
+    {
+      "name": "Qwen4 Max",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 463,
+      "notes": [],
+      "aa": {
+        "name": "Qwen4 Max",
+        "slug": null,
+        "intelligence": 39.44,
+        "estimated": false,
+        "creator": "Alibaba",
+        "openWeights": false,
+        "contextWindow": 983616
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 463
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 1850
+      }
+    },
+    {
+      "name": "SubQ Savant 1.5",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 30,
+      "monthlyRequests": 7020,
+      "notes": [],
+      "aa": {
+        "name": "SubQ Savant 1.5",
+        "slug": null,
+        "intelligence": 37.52,
+        "estimated": false,
+        "creator": "Subquadratic",
+        "openWeights": false,
+        "contextWindow": 4194304
+      },
+      "go": {
+        "monthlyLimit": 30,
+        "monthlyRequests": 7020
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 28100
+      }
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 41200,
+      "notes": [],
+      "aa": {
+        "name": "Muse Ember 1.1 (Max)",
+        "slug": null,
+        "intelligence": 37.37,
+        "estimated": false,
+        "creator": "Meta",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 41200
+      },
+      "go-plus": {
+        "monthlyLimit": 240,
+        "monthlyRequests": 165000
+      }
+    },
+    {
+      "name": "GLM-5.4",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 198,
+      "notes": [],
+      "aa": {
+        "name": "GLM-5.4 (Max)",
+        "slug": null,
+        "intelligence": 37.17,
+        "estimated": false,
+        "creator": "Z.ai",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 198
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 792
+      }
+    },
+    {
+      "name": "Step 5",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 426,
+      "notes": [],
+      "aa": {
+        "name": "Step 5",
+        "slug": null,
+        "intelligence": 36.55,
+        "estimated": false,
+        "creator": "StepFun",
+        "openWeights": false,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 426
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 1700
+      }
+    },
+    {
+      "name": "Grok 4.7",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 169,
+      "notes": [],
+      "aa": {
+        "name": "Grok 4.7 (Xhigh)",
+        "slug": null,
+        "intelligence": 34.39,
+        "estimated": false,
+        "creator": "SpaceXAI",
+        "openWeights": false,
+        "contextWindow": 500000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 169
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 676
+      }
+    },
+    {
+      "name": "Claude Haiku 5.5",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 3850,
+      "notes": [],
+      "aa": {
+        "name": "Claude Haiku 5.5 (Max)",
+        "slug": null,
+        "intelligence": 34.15,
+        "estimated": false,
+        "creator": "Anthropic",
+        "openWeights": false,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 3850
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 15400
+      }
+    },
+    {
+      "name": "MiMo-V2.6-Pro",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 3260,
+      "notes": [],
+      "aa": {
+        "name": "MiMo-V2.6-Pro",
+        "slug": null,
+        "intelligence": 27.48,
+        "estimated": false,
+        "creator": "Xiaomi",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 3260
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 13000
+      }
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 6320,
+      "notes": [],
+      "aa": {
+        "name": "GLM-5.3-Flash (Max)",
+        "slug": null,
+        "intelligence": 25.9,
+        "estimated": false,
+        "creator": "Z.ai",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 6320
+      },
+      "go-plus": {
+        "monthlyLimit": 180,
+        "monthlyRequests": 18900
+      }
+    },
+    {
+      "name": "GPT-6 Luna",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 4230,
+      "notes": [],
+      "aa": {
+        "name": "GPT-6 Luna (Max)",
+        "slug": null,
+        "intelligence": 24.39,
+        "estimated": false,
+        "creator": "OpenAI",
+        "openWeights": false,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 4230
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 16900
+      }
+    },
+    {
+      "name": "Beam Contributor",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": "unlimited",
+      "monthlyRequests": "unlimited",
+      "notes": [],
+      "aa": {
+        "name": "Beam 1.0",
+        "slug": null,
+        "intelligence": 15.4,
+        "estimated": false,
+        "creator": "Reflection",
+        "openWeights": true,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      },
+      "go-plus": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      }
+    },
+    {
+      "name": "DeepSeek V4 Pro",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 1040,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 1040
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 4180
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 4300,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 4300
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 17200
+      }
+    },
+    {
+      "name": "Gemini 4 Argon",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 142,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 142
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 566
+      }
+    },
+    {
+      "name": "GLM-5.3",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 200,
+      "monthlyRequests": 2640,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 200,
+        "monthlyRequests": 2640
+      },
+      "go-plus": {
+        "monthlyLimit": 400,
+        "monthlyRequests": 5280
+      }
+    },
+    {
+      "name": "GLM-5.3 Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 105,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 105
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 418
+      }
+    },
+    {
+      "name": "GPT-5.6 Luna",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 2050,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 2050
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 8200
+      }
+    },
+    {
+      "name": "Hy4",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 2710,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 2710
+      },
+      "go-plus": {
+        "monthlyLimit": 240,
+        "monthlyRequests": 10800
+      }
+    },
+    {
+      "name": "Hy4.1 flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 100,
+      "monthlyRequests": 60700,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 100,
+        "monthlyRequests": 60700
+      },
+      "go-plus": {
+        "monthlyLimit": 200,
+        "monthlyRequests": 121000
+      }
+    },
+    {
+      "name": "Iceman Contributor Free",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": "unlimited",
+      "monthlyRequests": "unlimited",
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      },
+      "go-plus": {
+        "monthlyLimit": "unlimited",
+        "monthlyRequests": "unlimited"
+      }
+    },
+    {
+      "name": "Kimi K3",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 98,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 98
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 392
+      }
+    },
+    {
+      "name": "Kimi K3.1 Pro Fast",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 117,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 117
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 468
+      }
+    },
+    {
+      "name": "LongCat-2.5",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 11400,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 11400
+      },
+      "go-plus": {
+        "monthlyLimit": 240,
+        "monthlyRequests": 45700
+      }
+    },
+    {
+      "name": "MiMo-V2.6-Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 30100,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 30100
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 60200
+      }
+    },
+    {
+      "name": "MiniMax M3.1 Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 20,
+      "monthlyRequests": 3880,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 20,
+        "monthlyRequests": 3880
+      },
+      "go-plus": {
+        "monthlyLimit": 80,
+        "monthlyRequests": 15500
+      }
+    },
+    {
+      "name": "MiniMax-M3",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 3210,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 3210
+      },
+      "go-plus": {
+        "monthlyLimit": 180,
+        "monthlyRequests": 9620
+      }
+    },
+    {
+      "name": "Qwen3.7 Plus",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 4310,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 4310
+      },
+      "go-plus": {
+        "monthlyLimit": 180,
+        "monthlyRequests": 12900
+      }
+    },
+    {
+      "name": "Qwen3.8 Flash",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 30,
+      "monthlyRequests": 5400,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 30,
+        "monthlyRequests": 5400
+      },
+      "go-plus": {
+        "monthlyLimit": 90,
+        "monthlyRequests": 16200
+      }
+    },
+    {
+      "name": "Qwen3.8 Max",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 162,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 162
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 647
+      }
+    },
+    {
+      "name": "SubQ Savant 1.4",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 30,
+      "monthlyRequests": 7020,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 30,
+        "monthlyRequests": 7020
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 28100
+      }
+    }
+  ],
+  "unmatched": [
+    "Kimi K3",
+    "GLM-5.3 Fast",
+    "Kimi K3.1 Pro Fast",
+    "Gemini 4 Argon",
+    "Qwen3.8 Max",
+    "DeepSeek V4 Pro",
+    "GPT-5.6 Luna",
+    "GLM-5.3",
+    "Hy4",
+    "MiniMax-M3",
+    "MiniMax M3.1 Flash",
+    "DeepSeek V4.1 Flash 1214 Fast",
+    "Qwen3.7 Plus",
+    "Qwen3.8 Flash",
+    "SubQ Savant 1.4",
+    "LongCat-2.5",
+    "MiMo-V2.6-Flash",
+    "Hy4.1 flash",
+    "Iceman Contributor Free"
+  ]
+}

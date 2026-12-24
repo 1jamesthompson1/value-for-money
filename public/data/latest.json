@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:21:07.489Z",
+  "generatedAt": "2026-12-24T12:29:51.333Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -17,33 +17,6 @@
   },
   "models": [
     {
-      "name": "Kimi K3.1 Pro",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 588,
-      "notes": [],
-      "aa": {
-        "name": "Kimi K3.1 Pro (Max)",
-        "slug": null,
-        "intelligence": 43.06,
-        "estimated": false,
-        "creator": "Kimi",
-        "openWeights": true,
-        "contextWindow": 1000000
-      },
-      "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 588
-      },
-      "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 1180
-      }
-    },
-    {
       "name": "Kimi K3.2 Flash",
       "input": null,
       "output": null,
@@ -55,7 +28,7 @@
       "aa": {
         "name": "Kimi K3.2 Flash (Max)",
         "slug": null,
-        "intelligence": 42.86,
+        "intelligence": 43.65,
         "estimated": false,
         "creator": "Kimi",
         "openWeights": false,
@@ -82,7 +55,7 @@
       "aa": {
         "name": "MiniMax-M4 (Max)",
         "slug": null,
-        "intelligence": 42.71,
+        "intelligence": 43.39,
         "estimated": false,
         "creator": "MiniMax",
         "openWeights": false,
@@ -98,6 +71,60 @@
       }
     },
     {
+      "name": "Kimi K3.1 Pro",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 588,
+      "notes": [],
+      "aa": {
+        "name": "Kimi K3.1 Pro (Max)",
+        "slug": null,
+        "intelligence": 43.16,
+        "estimated": false,
+        "creator": "Kimi",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 588
+      },
+      "go-plus": {
+        "monthlyLimit": 120,
+        "monthlyRequests": 1180
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 100,
+      "monthlyRequests": 43300,
+      "notes": [],
+      "aa": {
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "slug": null,
+        "intelligence": 39.57,
+        "estimated": false,
+        "creator": "DeepSeek",
+        "openWeights": true,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 100,
+        "monthlyRequests": 43300
+      },
+      "go-plus": {
+        "monthlyLimit": 200,
+        "monthlyRequests": 86700
+      }
+    },
+    {
       "name": "Qwen4 Max",
       "input": null,
       "output": null,
@@ -109,7 +136,7 @@
       "aa": {
         "name": "Qwen4 Max",
         "slug": null,
-        "intelligence": 39.24,
+        "intelligence": 39.44,
         "estimated": false,
         "creator": "Alibaba",
         "openWeights": false,
@@ -125,30 +152,57 @@
       }
     },
     {
-      "name": "DeepSeek V4.1 Flash 1214",
+      "name": "SubQ Savant 1.5",
       "input": null,
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 100,
-      "monthlyRequests": 43300,
+      "monthlyLimit": 30,
+      "monthlyRequests": 7020,
       "notes": [],
       "aa": {
-        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "name": "SubQ Savant 1.5",
         "slug": null,
-        "intelligence": 37.67,
+        "intelligence": 37.52,
         "estimated": false,
-        "creator": "DeepSeek",
-        "openWeights": true,
-        "contextWindow": 1000000
+        "creator": "Subquadratic",
+        "openWeights": false,
+        "contextWindow": 4194304
       },
       "go": {
-        "monthlyLimit": 100,
-        "monthlyRequests": 43300
+        "monthlyLimit": 30,
+        "monthlyRequests": 7020
       },
       "go-plus": {
-        "monthlyLimit": 200,
-        "monthlyRequests": 86700
+        "monthlyLimit": 120,
+        "monthlyRequests": 28100
+      }
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 60,
+      "monthlyRequests": 41200,
+      "notes": [],
+      "aa": {
+        "name": "Muse Ember 1.1 (Max)",
+        "slug": null,
+        "intelligence": 37.37,
+        "estimated": false,
+        "creator": "Meta",
+        "openWeights": false,
+        "contextWindow": 1048576
+      },
+      "go": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 41200
+      },
+      "go-plus": {
+        "monthlyLimit": 240,
+        "monthlyRequests": 165000
       }
     },
     {
@@ -166,7 +220,7 @@
         "intelligence": 37.17,
         "estimated": false,
         "creator": "Z.ai",
-        "openWeights": false,
+        "openWeights": true,
         "contextWindow": 1000000
       },
       "go": {
@@ -176,33 +230,6 @@
       "go-plus": {
         "monthlyLimit": 60,
         "monthlyRequests": 792
-      }
-    },
-    {
-      "name": "Muse Ember 1.1",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 41200,
-      "notes": [],
-      "aa": {
-        "name": "Muse Ember 1.1 (Max)",
-        "slug": null,
-        "intelligence": 37.09,
-        "estimated": false,
-        "creator": "Meta",
-        "openWeights": false,
-        "contextWindow": 1048576
-      },
-      "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 41200
-      },
-      "go-plus": {
-        "monthlyLimit": 240,
-        "monthlyRequests": 165000
       }
     },
     {
@@ -217,7 +244,7 @@
       "aa": {
         "name": "Step 5",
         "slug": null,
-        "intelligence": 36.45,
+        "intelligence": 36.55,
         "estimated": false,
         "creator": "StepFun",
         "openWeights": false,
@@ -233,33 +260,6 @@
       }
     },
     {
-      "name": "Claude Haiku 5.5",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 15,
-      "monthlyRequests": 3850,
-      "notes": [],
-      "aa": {
-        "name": "Claude Haiku 5.5 (Max)",
-        "slug": null,
-        "intelligence": 34.05,
-        "estimated": false,
-        "creator": "Anthropic",
-        "openWeights": false,
-        "contextWindow": 1000000
-      },
-      "go": {
-        "monthlyLimit": 15,
-        "monthlyRequests": 3850
-      },
-      "go-plus": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 15400
-      }
-    },
-    {
       "name": "Grok 4.7",
       "input": null,
       "output": null,
@@ -271,7 +271,7 @@
       "aa": {
         "name": "Grok 4.7 (Xhigh)",
         "slug": null,
-        "intelligence": 34.01,
+        "intelligence": 34.39,
         "estimated": false,
         "creator": "SpaceXAI",
         "openWeights": false,
@@ -287,6 +287,33 @@
       }
     },
     {
+      "name": "Claude Haiku 5.5",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 3850,
+      "notes": [],
+      "aa": {
+        "name": "Claude Haiku 5.5 (Max)",
+        "slug": null,
+        "intelligence": 34.15,
+        "estimated": false,
+        "creator": "Anthropic",
+        "openWeights": false,
+        "contextWindow": 1000000
+      },
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 3850
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 15400
+      }
+    },
+    {
       "name": "MiMo-V2.6-Pro",
       "input": null,
       "output": null,
@@ -298,7 +325,7 @@
       "aa": {
         "name": "MiMo-V2.6-Pro",
         "slug": null,
-        "intelligence": 27.43,
+        "intelligence": 27.48,
         "estimated": false,
         "creator": "Xiaomi",
         "openWeights": true,
@@ -528,7 +555,7 @@
       }
     },
     {
-      "name": "Hy4 flash",
+      "name": "Hy4.1 flash",
       "input": null,
       "output": null,
       "cachedRead": null,
@@ -737,22 +764,22 @@
       }
     },
     {
-      "name": "SubQ Savant 1.4 Free",
+      "name": "SubQ Savant 1.4",
       "input": null,
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": "unlimited",
-      "monthlyRequests": "unlimited",
+      "monthlyLimit": 30,
+      "monthlyRequests": 7020,
       "notes": [],
       "aa": null,
       "go": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
+        "monthlyLimit": 30,
+        "monthlyRequests": 7020
       },
       "go-plus": {
-        "monthlyLimit": "unlimited",
-        "monthlyRequests": "unlimited"
+        "monthlyLimit": 120,
+        "monthlyRequests": 28100
       }
     }
   ],
@@ -771,10 +798,10 @@
     "DeepSeek V4.1 Flash 1214 Fast",
     "Qwen3.7 Plus",
     "Qwen3.8 Flash",
+    "SubQ Savant 1.4",
     "LongCat-2.5",
     "MiMo-V2.6-Flash",
-    "Hy4 flash",
-    "Iceman Contributor Free",
-    "SubQ Savant 1.4 Free"
+    "Hy4.1 flash",
+    "Iceman Contributor Free"
   ]
 }
