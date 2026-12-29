@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:21:34.683Z",
+  "generatedAt": "2026-12-29T13:34:05.905Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -157,8 +157,8 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 30,
-      "monthlyRequests": 7020,
+      "monthlyLimit": 60,
+      "monthlyRequests": 14000,
       "notes": [],
       "aa": {
         "name": "SubQ Savant 1.5",
@@ -170,12 +170,12 @@
         "contextWindow": 4194304
       },
       "go": {
-        "monthlyLimit": 30,
-        "monthlyRequests": 7020
+        "monthlyLimit": 60,
+        "monthlyRequests": 14000
       },
       "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 28100
+        "monthlyLimit": 240,
+        "monthlyRequests": 56100
       }
     },
     {
@@ -769,17 +769,17 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 30,
-      "monthlyRequests": 7020,
+      "monthlyLimit": 60,
+      "monthlyRequests": 14000,
       "notes": [],
       "aa": null,
       "go": {
-        "monthlyLimit": 30,
-        "monthlyRequests": 7020
+        "monthlyLimit": 60,
+        "monthlyRequests": 14000
       },
       "go-plus": {
-        "monthlyLimit": 120,
-        "monthlyRequests": 28100
+        "monthlyLimit": 240,
+        "monthlyRequests": 56100
       }
     }
   ],
@@ -798,8 +798,8 @@
     "DeepSeek V4.1 Flash 1214 Fast",
     "Qwen3.7 Plus",
     "Qwen3.8 Flash",
-    "SubQ Savant 1.4",
     "LongCat-2.5",
+    "SubQ Savant 1.4",
     "MiMo-V2.6-Flash",
     "Hy4.1 flash",
     "Iceman Contributor Free"
