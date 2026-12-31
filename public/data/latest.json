@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:52:13.903Z",
+  "generatedAt": "2026-12-31T13:09:00.737Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -541,17 +541,17 @@
       "output": null,
       "cachedRead": null,
       "cachedWrite": null,
-      "monthlyLimit": 60,
-      "monthlyRequests": 2710,
+      "monthlyLimit": 15,
+      "monthlyRequests": 677,
       "notes": [],
       "aa": null,
       "go": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 2710
+        "monthlyLimit": 15,
+        "monthlyRequests": 677
       },
       "go-plus": {
-        "monthlyLimit": 240,
-        "monthlyRequests": 10800
+        "monthlyLimit": 60,
+        "monthlyRequests": 2710
       }
     },
     {
@@ -789,10 +789,10 @@
     "Kimi K3.1 Pro Fast",
     "Gemini 4 Argon",
     "Qwen3.8 Max",
+    "Hy4",
     "DeepSeek V4 Pro",
     "GPT-5.6 Luna",
     "GLM-5.3",
-    "Hy4",
     "MiniMax-M3",
     "MiniMax M3.1 Flash",
     "DeepSeek V4.1 Flash 1214 Fast",
