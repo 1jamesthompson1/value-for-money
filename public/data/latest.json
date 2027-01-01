@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:09:00.737Z",
+  "generatedAt": "2027-01-01T13:41:30.244Z",
   "sources": {
     "opencode": "https://opencode.ai/console/go/",
     "artificialAnalysis": "https://artificialanalysis.ai/leaderboards/models",
@@ -260,33 +260,6 @@
       }
     },
     {
-      "name": "Grok 4.7",
-      "input": null,
-      "output": null,
-      "cachedRead": null,
-      "cachedWrite": null,
-      "monthlyLimit": 15,
-      "monthlyRequests": 169,
-      "notes": [],
-      "aa": {
-        "name": "Grok 4.7 (Xhigh)",
-        "slug": null,
-        "intelligence": 34.39,
-        "estimated": false,
-        "creator": "SpaceXAI",
-        "openWeights": false,
-        "contextWindow": 500000
-      },
-      "go": {
-        "monthlyLimit": 15,
-        "monthlyRequests": 169
-      },
-      "go-plus": {
-        "monthlyLimit": 60,
-        "monthlyRequests": 676
-      }
-    },
-    {
       "name": "Claude Haiku 5.5",
       "input": null,
       "output": null,
@@ -533,6 +506,25 @@
       "go-plus": {
         "monthlyLimit": 60,
         "monthlyRequests": 8200
+      }
+    },
+    {
+      "name": "Grok 4.7",
+      "input": null,
+      "output": null,
+      "cachedRead": null,
+      "cachedWrite": null,
+      "monthlyLimit": 15,
+      "monthlyRequests": 169,
+      "notes": [],
+      "aa": null,
+      "go": {
+        "monthlyLimit": 15,
+        "monthlyRequests": 169
+      },
+      "go-plus": {
+        "monthlyLimit": 60,
+        "monthlyRequests": 676
       }
     },
     {
@@ -789,6 +781,7 @@
     "Kimi K3.1 Pro Fast",
     "Gemini 4 Argon",
     "Qwen3.8 Max",
+    "Grok 4.7",
     "Hy4",
     "DeepSeek V4 Pro",
     "GPT-5.6 Luna",
